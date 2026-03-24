@@ -23,10 +23,10 @@
   <img src="https://skillicons.dev/icons?i=docker,git,aws&theme=dark" alt="devops stack" />
 </div>
 
-### 🤖 Especialidades & Ferramentas
-* **AI Integration:** Llama IA (utilizado no projeto *thatbot*)
-* **Frameworks:** Next.js (com foco em performance e SEO)
-* **Real-time:** Supabase & Firebase
+### Most Used
+* **AI Integration:** Llama IA and groq
+* **Frameworks:** Next.js To web aplications
+* **Realtime:** Supabase & Firebase
 
 ---
 
@@ -35,7 +35,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mozart-personal&theme=tokyonight&hide_border=true" alt="streak stats" />
 </div>
 
-### 🌐 Vamos Conversar?
+### 🌐 Let's Chat!
 <div align="center">
   <a href="https://discord.com/users/1481620782508413060" target="_blank">
     <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="discord" />
